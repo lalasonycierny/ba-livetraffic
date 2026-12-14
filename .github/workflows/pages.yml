@@ -25,7 +25,7 @@ jobs:
       - run: pip install requests pandas matplotlib
       - run: python traffic.py stats --out site --html
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deployment
