@@ -27,7 +27,7 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install requests pandas matplotlib
       - run: python traffic.py stats --out site --html
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
