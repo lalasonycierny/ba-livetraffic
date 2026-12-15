@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
       - run: pip install requests pandas matplotlib
       - run: python traffic.py stats --out site --html
       - uses: actions/configure-pages@v5
